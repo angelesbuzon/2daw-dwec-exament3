@@ -1,0 +1,23 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    gap: 100px;
+    font-weight: bold;
+}
+
+.tema1 {
+    background-color:rgb(250, 229, 172);
+    color: rgb(37, 37, 37);
+}
+
+.tema2 {
+    background-color: darkblue;
+    color: yellow;
+}
+
+.tema3 {
+    background-color:brown;
+    color: whitesmoke;
+}
